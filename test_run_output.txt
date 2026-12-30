@@ -1,0 +1,27 @@
+ASSIGNMENT 3 - PHASE C: FEDERATED LEARNING
+Synthetic dataset | 5 non-IID clients | 15 rounds
+\nFINAL TEST METRICS
+Method                  Accuracy  Precision    Recall        F1
+FedAvg                    0.9646     0.9622    0.9662    0.9642
+FedAvg + ZKP              0.9646     0.9622    0.9662    0.9642
+FedAvg + ZKP + OT         0.9646     0.9622    0.9662    0.9642
+\nOVERHEAD
+FedAvg rejected= 0 mean gate ms= 0.0
+FedAvg + ZKP rejected= 0 mean gate ms= 0.0256
+FedAvg + ZKP + OT rejected= 0 mean gate ms= 0.0204
+OT audit demo: {'selected_audit_summary': {'client': 2, 'update_norm': 0.14391133033902917}, 'request_has_explicit_index': False}
+Figure(800x500)
+Figure(900x500)
+Figure(800x400)
+\nSaved three PNG graphs and phase_c_results.json
+PHASE C EXECUTION COMPLETED
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

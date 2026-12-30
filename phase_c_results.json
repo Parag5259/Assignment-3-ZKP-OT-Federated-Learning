@@ -1,0 +1,56 @@
+{
+  "dataset": "synthetic binary classification",
+  "seed": 2026,
+  "clients": 5,
+  "rounds": 15,
+  "results": [
+    {
+      "mode": "FedAvg",
+      "final_metrics": {
+        "accuracy": 0.9645833333333333,
+        "precision": 0.9621848739495799,
+        "recall": 0.9662447257383966,
+        "f1": 0.9642105263157894
+      },
+      "rejected_updates": 0,
+      "mean_gate_time_ms": 0.0,
+      "ot_audit": null
+    },
+    {
+      "mode": "FedAvg + ZKP",
+      "final_metrics": {
+        "accuracy": 0.9645833333333333,
+        "precision": 0.9621848739495799,
+        "recall": 0.9662447257383966,
+        "f1": 0.9642105263157894
+      },
+      "rejected_updates": 0,
+      "mean_gate_time_ms": 0.025603226667575047,
+      "ot_audit": null
+    },
+    {
+      "mode": "FedAvg + ZKP + OT",
+      "final_metrics": {
+        "accuracy": 0.9645833333333333,
+        "precision": 0.9621848739495799,
+        "recall": 0.9662447257383966,
+        "f1": 0.9642105263157894
+      },
+      "rejected_updates": 0,
+      "mean_gate_time_ms": 0.02039344000024812,
+      "ot_audit": {
+        "selected_audit_summary": {
+          "client": 2,
+          "update_norm": 0.14391133033902917
+        },
+        "request_has_explicit_index": false
+      }
+    }
+  ],
+  "limitations": [
+    "Synthetic data; not a benchmark.",
+    "Centralized simulation, not deployed multi-device FL.",
+    "Toy insecure Schnorr-style gate; norm checked openly, not a ZK range proof.",
+    "OT is a conceptual audit-selection simulation, not secure OT and not used to aggregate all clients."
+  ]
+}
